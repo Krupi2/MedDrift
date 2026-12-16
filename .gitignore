@@ -1,0 +1,16 @@
+# Środowiska wirtualne i cache Pythona
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE oraz pliki tymczasowe
+.idea/
+.vscode/
+~$*.docx
+
+# Wgrywane pliki użytkowników
+data/uploads/*
+!data/uploads/.gitkeep
