@@ -32,8 +32,8 @@ os.makedirs(BASE_RESULTS_DIR, exist_ok=True)
 os.makedirs(UPLOADS_DIR, exist_ok=True)
 
 # Domyślne dane logowania (nadpisywane przez zmienne środowiskowe w docker-compose.yml)
-APP_USER = os.environ.get("APP_USER", "admin")
-APP_PASSWORD = os.environ.get("APP_PASSWORD", "zmien_to_haslo_123")
+APP_USER = os.environ.get("APP_USER", "recenzent")
+APP_PASSWORD = os.environ.get("APP_PASSWORD", "MedDrift2026")
 MAX_LOGIN_ATTEMPTS = 5
 
 
